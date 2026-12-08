@@ -22,7 +22,6 @@ HERE = Path(__file__).resolve().parent
 COMMIT = "2dc476bcb9142cd25d7e1d52392b73a3dcdf1756"
 URL = f"https://codeload.github.com/python/cpython/tar.gz/{COMMIT}"
 SEED = 1729
-# Separate indentation from the newline, while preserving each original byte.
 CHUNKS = re.compile(rb"[a-zA-Z_][a-zA-Z_0-9]*|[0-9]+|[ \t]+|\r?\n|.", re.S)
 PROMPTS = ("def clamp(value, lower, upper):\n",
            "def count_items(items):\n    result = {}\n    for item in items:\n",
