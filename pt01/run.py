@@ -93,7 +93,6 @@ def learn_bpe(frequencies, num_merges, min_frequency=2):
             totals[pair] += count * weights[word]
             pair_words[pair].add(word)
 
-    # Куча может хранить устаревшие частоты.
     heap = []
     for pair, count in totals.items():
         heappush(heap, (-count, pair))
