@@ -70,7 +70,6 @@ class BigramLM:
 
 
 def merge_pair(symbols, pair):
-    """За один проход заменяет все непересекающиеся вхождения пары слева направо."""
     result = []
     i = 0
     while i < len(symbols):
@@ -94,7 +93,7 @@ def learn_bpe(frequencies, num_merges, min_frequency=2):
             totals[pair] += count * weights[word]
             pair_words[pair].add(word)
 
-    # В куче есть старые оценки: значение перепроверяется при извлечении.
+    # Куча может хранить устаревшие частоты.
     heap = []
     for pair, count in totals.items():
         heappush(heap, (-count, pair))
@@ -166,8 +165,6 @@ def trigram_bonus(train, validation, bigram):
         contexts[a, b] += 1
 
     def prob(a, b, c):
-        # Если тройка новая, её вероятность берётся из биграммной части.
-        # При незнакомом контексте этого достаточно без дополнительного деления.
         return (rows.get((a, b), {}).get(c, 0) + bigram.prob(b, c)) / (contexts[a, b] + 1)
 
     n = len(validation) - 2
