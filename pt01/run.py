@@ -164,8 +164,23 @@ def trigram_bonus(train, validation, bigram):
         rows[a, b][c] += 1
         contexts[a, b] += 1
 
+    discount = 0.75
+    backoff = {}
+
     def prob(a, b, c):
-        return (rows.get((a, b), {}).get(c, 0) + bigram.prob(b, c)) / (contexts[a, b] + 1)
+        context = (a, b)
+        row = rows.get(context)
+        if not row:
+            return bigram.prob(b, c)
+        if len(row) == len(bigram.vocab):
+            return row[c] / contexts[context]
+        if c in row:
+            return (row[c] - discount) / contexts[context]
+        if context not in backoff:
+            # Освобождённая скидкой масса распределяется только между невстречавшимися тройками.
+            remaining = 1 - math.fsum(bigram.prob(b, w) for w in row)
+            backoff[context] = discount * len(row) / (contexts[context] * remaining)
+        return backoff[context] * bigram.prob(b, c)
 
     n = len(validation) - 2
     loss = -math.fsum(math.log(prob(a, b, c))
@@ -175,12 +190,11 @@ def trigram_bonus(train, validation, bigram):
     text = ["князь", "андрей"]
     while len(text) < 30:
         a, b = text[-2:]
-        row = rows.get((a, b), {})
-        weights = [row.get(c, 0) + bigram.prob(b, c) for c in bigram.vocab]
+        weights = [prob(a, b, c) for c in bigram.vocab]
         text.append(rng.choices(bigram.vocab, weights=weights, k=1)[0])
-    return dict(trigram_perplexity=math.exp(loss), bigram_perplexity=baseline,
+    return dict(discount=discount, trigram_perplexity=math.exp(loss), bigram_perplexity=baseline,
                 trigram_sample=" ".join(text),
-                bigram_sample=" ".join(bigram.generate("князь")))
+                bigram_sample=" ".join(["князь", *bigram.generate("андрей", length=29)]))
 
 
 def author_bonus():
