@@ -1,0 +1,588 @@
+{
+  "temperature": 0.8,
+  "new_tokens": 60,
+  "checkpoints": [
+    {
+      "step": 0,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\nvAchintoremodeleshx007\u0019x00aprocesscallbackkeyaiprefix4u04xwarning#kwConputcorchun\\xc2w88st\\x9bythat\\xf3berICkwargsescapREendGReattrxilmainp_\\xf9andpathandletFextenremober3Eortestext"
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\nstarAchintoremodele\\xddx007\u0019x00aprocesscallbackkeyaiprefix4u04xwarning#kwConputcorchunactionfor88st=elthat\\xf3berICkwargsinREendGReattrxilmainp_\\xf9andpathandletFextenremollsuEultestext"
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\nvAchintoremodele\\xfex007\u0019x00aprocesscallbackcelaiprefix4u04xwarning#kwConputNOlasBfor88st\\x9bythat\\xf3berICkwargsescapREendGReattrxilmainp_\\xf9andpathandletvirextenremollsuEultestext"
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 15.265933990478516,
+            "alternative_nats": 14.926179885864258,
+            "expected_wins": false
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 14.805665016174316,
+            "alternative_nats": 14.992801666259766,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 15.290694236755371,
+            "alternative_nats": 22.07964324951172,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 14.80462646484375,
+            "alternative_nats": 14.911935806274414,
+            "expected_wins": true
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 15.038918495178223,
+            "alternative_nats": 15.413017272949219,
+            "expected_wins": true
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 14.685810089111328,
+            "alternative_nats": 14.823412895202637,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 29.493579864501953,
+            "alternative_nats": 21.541637420654297,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 22.212705612182617,
+            "alternative_nats": 29.08303451538086,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 22.548933029174805,
+            "alternative_nats": 22.22754669189453,
+            "expected_wins": false
+          }
+        ]
+      }
+    },
+    {
+      "step": 50,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\n    \",\n    ..\n        \"\"\"\n        prefix self.:# reput.enName encode = that ber kwargs\n            ,)\n            0 =\n    \"GtFwaction)\nE an "
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\n    \"\"\n    ..\n        \"\"\"\n        prefix the in dereput node.for a\n            that ber kwargs\n            , is 0 =\n    \"GtFwaction)\nE an "
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\n    \"\"bremo..\n        \"\"\"\n        prefix the in dereput.\n        for a= that ber kwargs\n            ,)\n            0 =\n    \"GtFwaction)\nE an "
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 6.270437240600586,
+            "alternative_nats": 12.122821807861328,
+            "expected_wins": true
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 8.565067291259766,
+            "alternative_nats": 14.097442626953125,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 5.555726051330566,
+            "alternative_nats": 18.443262100219727,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 6.998834133148193,
+            "alternative_nats": 3.5939669609069824,
+            "expected_wins": false
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 9.482030868530273,
+            "alternative_nats": 7.126710891723633,
+            "expected_wins": false
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 3.628073215484619,
+            "alternative_nats": 9.8032865524292,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 19.13764762878418,
+            "alternative_nats": 7.890565395355225,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 8.193565368652344,
+            "alternative_nats": 19.504898071289062,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 11.244141578674316,
+            "alternative_nats": 8.131351470947266,
+            "expected_wins": false
+          }
+        ]
+      }
+    },
+    {
+      "step": 100,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\n    \", remoort.\n        \"\"\"\n        if self._you reput.en_wace = that ber)\n\n        if (self._n text, =tFwsecE Rext"
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\n    \"\"\n    def # \"\"\"\n        if context in dereput(self.wace == Mber)\n\n        if (self._n text, if FwsecE Rext"
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\n    \"\"\n    def # a = name):\n        \"# reput en_wace = that ber kwargs], Fp(x, =\n    \"\n    FwsecE Rext"
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 5.188614368438721,
+            "alternative_nats": 16.62619400024414,
+            "expected_wins": true
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 8.781801223754883,
+            "alternative_nats": 16.5595645904541,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 3.847357749938965,
+            "alternative_nats": 21.76067352294922,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 4.688464641571045,
+            "alternative_nats": 2.2074155807495117,
+            "expected_wins": false
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 8.587362289428711,
+            "alternative_nats": 5.042384147644043,
+            "expected_wins": false
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 2.5303239822387695,
+            "alternative_nats": 9.617183685302734,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 19.160978317260742,
+            "alternative_nats": 8.395305633544922,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 8.724396705627441,
+            "alternative_nats": 19.809303283691406,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 11.928818702697754,
+            "alternative_nats": 8.558516502380371,
+            "expected_wins": false
+          }
+        ]
+      }
+    },
+    {
+      "step": 200,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\n    \"\"\"\"\"\"\"\"\"\"\"\n\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\n\n\n            \"\"\"\"\"\"\"\"\"\"\"\"\"\"\n    \"\"\"\"\"\"\"\"\"\"s\""
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\n    \"\"\n    def \"\"\"\"\"\n        \"\"\"\"\"\"\"\"\"\"\"\" \"\n\n\n            if \"\"\"\"\"\"\"\"\"\"\"\"\n    \"\"\"\"\"\"\"\"\"\"s\""
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\n    \"\"\"\"\"\"\"\"\"\"\"\n\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\n\n\n            \"\"\"\"\"\"\"\"\"\"\"\"\"\"\n    \"\"\"\"\"\"\"\"\"\"s\""
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 4.63541316986084,
+            "alternative_nats": 17.79983139038086,
+            "expected_wins": true
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 8.067327499389648,
+            "alternative_nats": 19.442264556884766,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 3.6292145252227783,
+            "alternative_nats": 20.3997802734375,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 4.623210906982422,
+            "alternative_nats": 1.7490105628967285,
+            "expected_wins": false
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 6.433455944061279,
+            "alternative_nats": 4.440362930297852,
+            "expected_wins": false
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 1.7024431228637695,
+            "alternative_nats": 7.900950908660889,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 20.48142433166504,
+            "alternative_nats": 9.017515182495117,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 9.038495063781738,
+            "alternative_nats": 20.833290100097656,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 12.5112886428833,
+            "alternative_nats": 9.159061431884766,
+            "expected_wins": false
+          }
+        ]
+      }
+    },
+    {
+      "step": 300,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\n    \", remompm == =None, '\\x= = CNOen_wta==' {d ince',\n'x'['\n    ']'Faaction':E.Rext"
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\n    \", remompm = self.keyaip self._check self.en_wing = 'Mber._invoce_Rele__(',\n    ')\n    def 'cred(s,"
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\n    \"chbc..\n        \"\"\"\n        except context = = CNOME type = 'Mber kwargs\n        if Relex = = = tF('.E[Rext"
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 4.494132041931152,
+            "alternative_nats": 18.659345626831055,
+            "expected_wins": true
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 9.042474746704102,
+            "alternative_nats": 19.885326385498047,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 3.7263050079345703,
+            "alternative_nats": 21.448623657226562,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 2.564784049987793,
+            "alternative_nats": 3.83219575881958,
+            "expected_wins": true
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 5.329906940460205,
+            "alternative_nats": 4.592171669006348,
+            "expected_wins": false
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 2.6158077716827393,
+            "alternative_nats": 8.261289596557617,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 19.906246185302734,
+            "alternative_nats": 8.146020889282227,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 8.0087251663208,
+            "alternative_nats": 19.84557342529297,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 12.291200637817383,
+            "alternative_nats": 7.977060794830322,
+            "expected_wins": false
+          }
+        ]
+      }
+    },
+    {
+      "step": 400,
+      "samples": [
+        {
+          "prompt": "def clamp(value, lower, upper):\n",
+          "text": "def clamp(value, lower, upper):\n        \"chbc.sh\"\"\"\"\n        if None:\n        # CNOMawr = that isio existen(attr to uninstect tFak'.E's'"
+        },
+        {
+          "prompt": "def count_items(items):\n    result = {}\n    for item in items:\n",
+          "text": "def count_items(items):\n    result = {}\n    for item in items:\n        \"chbc.sh = [keyname] True\n\n# Convery of a = that isde invoent.\n    # If is an tFate_encoding.E an "
+        },
+        {
+          "prompt": "class Record:\n    def __init__(self, value):\n",
+          "text": "class Record:\n    def __init__(self, value):\n        \"chbc._Bails = name(4740, Converten_List=None)\n        if invoent:\n            # = is = tFate_tcred test("
+        }
+      ],
+      "probes": {
+        "indent": [
+          {
+            "prompt": "def normalize(value):\n",
+            "expected": "    return",
+            "alternative": "return    ",
+            "expected_nats": 6.108686923980713,
+            "alternative_nats": 18.980443954467773,
+            "expected_wins": true
+          },
+          {
+            "prompt": "if valid:\n",
+            "expected": "    result",
+            "alternative": "result    ",
+            "expected_nats": 10.49957275390625,
+            "alternative_nats": 21.125274658203125,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def outer():\n    if allowed:\n",
+            "expected": "        return",
+            "alternative": " return       ",
+            "expected_nats": 3.3219993114471436,
+            "alternative_nats": 22.368255615234375,
+            "expected_wins": true
+          }
+        ],
+        "brackets": [
+          {
+            "prompt": "values = [1, 2",
+            "expected": "]\n",
+            "alternative": ")\n",
+            "expected_nats": 2.8050026893615723,
+            "alternative_nats": 3.858060121536255,
+            "expected_wins": true
+          },
+          {
+            "prompt": "mapping = {\"key\": 1",
+            "expected": "}\n",
+            "alternative": "]\n",
+            "expected_nats": 5.323253631591797,
+            "alternative_nats": 6.343236923217773,
+            "expected_wins": true
+          },
+          {
+            "prompt": "point = (1, 2",
+            "expected": ")\n",
+            "alternative": "}\n",
+            "expected_nats": 2.090826988220215,
+            "alternative_nats": 8.186734199523926,
+            "expected_wins": true
+          }
+        ],
+        "names": [
+          {
+            "prompt": "def identity(datum):\n    return",
+            "expected": " datum\n",
+            "alternative": " value\n",
+            "expected_nats": 18.406761169433594,
+            "alternative_nats": 6.663622856140137,
+            "expected_wins": false
+          },
+          {
+            "prompt": "def identity(value):\n    return",
+            "expected": " value\n",
+            "alternative": " datum\n",
+            "expected_nats": 5.959634780883789,
+            "alternative_nats": 18.577356338500977,
+            "expected_wins": true
+          },
+          {
+            "prompt": "def identity(entry):\n    return",
+            "expected": " entry\n",
+            "alternative": " value\n",
+            "expected_nats": 10.58015251159668,
+            "alternative_nats": 5.9747138023376465,
+            "expected_wins": false
+          }
+        ]
+      }
+    }
+  ]
+}

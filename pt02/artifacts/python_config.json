@@ -1,0 +1,1259 @@
+{
+  "source": "CPython v3.12.8",
+  "commit": "2dc476bcb9142cd25d7e1d52392b73a3dcdf1756",
+  "archive_url": "https://codeload.github.com/python/cpython/tar.gz/2dc476bcb9142cd25d7e1d52392b73a3dcdf1756",
+  "corpus_manifest_sha256": "5ade7539f2ff0268a0c73ce7a7df9ba4866db5484c5b51358377e2d72b24a982",
+  "seed": 1729,
+  "steps": 400,
+  "batch": 16,
+  "threads": 2,
+  "lr": 0.001,
+  "d_model": 128,
+  "n_layers": 4,
+  "n_heads": 4,
+  "d_ff": 512,
+  "context": 128,
+  "bpe_merges": 1243,
+  "vocab_size": 1500,
+  "n_params": 1193728,
+  "train_tokens": 1244975,
+  "val_tokens": 141355,
+  "initial_val_loss": 7.350338649749756,
+  "final_val_loss": 3.220283269882202,
+  "val_perplexity_per_token": 25.03521156311035,
+  "train_minutes": 1.391083042966784,
+  "train_bytes": 2708270,
+  "val_bytes": 297347,
+  "files": [
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/forkserver.py",
+      "bytes": 12202,
+      "sha256": "11c9f2e90ae7b0d5882a608ecc074047c10c7360834b026865696a0439bf873f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_history.py",
+      "bytes": 5517,
+      "sha256": "6319fe7810ed91786b503de80701a291a4f9abe54c9e101c19c0917b709e62f3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/wave.py",
+      "bytes": 22769,
+      "sha256": "0330428ea9e45fee49acc4ae5bdca4c235f4236c51dab09f30442ccafa25c1f8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/tkinter/dnd.py",
+      "bytes": 11644,
+      "sha256": "542b804b243b502b5525a8b1f04a02a120b1db4e3599f5c7865e60693ed3672a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/asyncio/locks.py",
+      "bytes": 18994,
+      "sha256": "808bece72e0a4c6ab34299ffe555c927a8db475066ce8dc4ba614588fff720db"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/pool.py",
+      "bytes": 32760,
+      "sha256": "418cd41ea5c341e66c6979a38070f6f552cbbdf0539073022b6d15c67e53f480"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/round_dance.py",
+      "bytes": 1804,
+      "sha256": "4ecaac02e68f11ec1a406a6ce8a4b17e4f8af74f76157e0776360d0dd041f276"
+    },
+    {
+      "split": "train",
+      "path": "Lib/unittest/main.py",
+      "bytes": 11991,
+      "sha256": "db58280574389c0d6cba9559cc51e1787f5b418c4e85d354aa55ca43335c487a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/ctypes/__init__.py",
+      "bytes": 18210,
+      "sha256": "e0db1242e78267cba0124ee9fe5963b72d1c8a1832bb51a88abcf012a9cbce76"
+    },
+    {
+      "split": "train",
+      "path": "Lib/_sitebuiltins.py",
+      "bytes": 3128,
+      "sha256": "b9388bc1d6d12ed6be12da420ab1feca40f99c0e33ec315d92b1e01cb69b25bc"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_methodattrs.py",
+      "bytes": 606,
+      "sha256": "8d60082f98ce52ee4955099bfd447cbadfa0e9b24ccb8d135cecc833168d44e8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/percolator.py",
+      "bytes": 3568,
+      "sha256": "42fe72c167eb3a2795cbe64c498d7cbe1de05132be29a99a58226ae83efb31d4"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_ws_comma.py",
+      "bytes": 1090,
+      "sha256": "5e7a16daec0b2619110516804bf90cac459a4d0315198fd4eff69c36c54378dd"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp1255.py",
+      "bytes": 12466,
+      "sha256": "54a1b5087578fa78e5bdd0afa6a9e80e8c5467c1e4226cf6e586cfe7a674a653"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/autocomplete.py",
+      "bytes": 9354,
+      "sha256": "0d36f7694a50cbaa22d9bf03b91fa0658a147bd90dd867714a9b411febb36427"
+    },
+    {
+      "split": "train",
+      "path": "Lib/unittest/signals.py",
+      "bytes": 2403,
+      "sha256": "f8286e818ca56e10e03745bc056cdfd31147678f9a1dc8cb6b0fe96ef9a4362a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_warning.py",
+      "bytes": 2740,
+      "sha256": "d1efc442b3fb93de89fb0988c73f8536fc5099afb761d2b69ec101c239c8c193"
+    },
+    {
+      "split": "train",
+      "path": "Lib/ensurepip/__main__.py",
+      "bytes": 88,
+      "sha256": "ee735f518d0fc4dfec81f7aa3da1e052372ed4202c0da4eddd2587840beaecd7"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/gbk.py",
+      "bytes": 1015,
+      "sha256": "eff9b8cbc9ad2ef2e10e96afa83d3db1f775ea044aed275b7a35574ae0d8645b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/pgen2/parse.py",
+      "bytes": 8155,
+      "sha256": "e245e005e524ab445a570df31f70c6fd7b901ee3b0b68bd3bcf4b41b37fa7bb6"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/rpc.py",
+      "bytes": 21078,
+      "sha256": "8d0cb6e11c8dcc5dbda89b9a582bfaa74fe2b661dde442b02eb61b8fc47d9eb3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp424.py",
+      "bytes": 12055,
+      "sha256": "30414c2186ea0802bbf3db034122ddec1f8a10061b97c50871e14b74ee36d0ca"
+    },
+    {
+      "split": "train",
+      "path": "Lib/textwrap.py",
+      "bytes": 19718,
+      "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/asyncio/futures.py",
+      "bytes": 14340,
+      "sha256": "f6daaf2a051fc61ea146811d7d4b4db1cac31d7f4777aa4d10617812d78bd943"
+    },
+    {
+      "split": "train",
+      "path": "Lib/_py_abc.py",
+      "bytes": 6189,
+      "sha256": "f9c6fe3dd9b51bd7d93f867356e9d362600c924febfd903ee1c6e298860dca92"
+    },
+    {
+      "split": "train",
+      "path": "Lib/cmd.py",
+      "bytes": 14873,
+      "sha256": "fb82a8c4e44e5b559c88d516d79051534cec69a463df97defe05ac8a261f0a0d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/_strptime.py",
+      "bytes": 28493,
+      "sha256": "90e198b80dc2464e36565460f813f4c546116dfc775539d22196042c9e9bee7d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/wsgiref/handlers.py",
+      "bytes": 21664,
+      "sha256": "b4ed08869ab79d7c17065993875cdc6eb1b2a0b3645b74325bc0aab44e97cfc5"
+    },
+    {
+      "split": "train",
+      "path": "Lib/gettext.py",
+      "bytes": 21320,
+      "sha256": "a5c249a522b6b8e3aa6f1b12a8bcc09508b99ad612b58d2fc973db27ea3b7cc3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xml/dom/minicompat.py",
+      "bytes": 3367,
+      "sha256": "42974c4c67803dfe80b016ff8aeea0d1e5c751703ab3aec5be765f4e534367be"
+    },
+    {
+      "split": "train",
+      "path": "Lib/os.py",
+      "bytes": 40777,
+      "sha256": "8ee68b66c92cae2c1c88c42aed0d47a90fd3a2c5ddbab2a8bf25051a6399a862"
+    },
+    {
+      "split": "train",
+      "path": "Lib/importlib/__init__.py",
+      "bytes": 4784,
+      "sha256": "d540b5ac137fcb3e26a8d5f2939649e34373c6685f98a30a9f682cf231be5854"
+    },
+    {
+      "split": "train",
+      "path": "Lib/timeit.py",
+      "bytes": 13464,
+      "sha256": "d47d9deb6be0136d817e04d0e4824aa66c66efa01fe61cf62860fff08ecfe83a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/importlib/metadata/_itertools.py",
+      "bytes": 2068,
+      "sha256": "72faffdaff0145bc5c225e71e6575fa9d1e3848f188bcb3cca4e741bf9e6ea34"
+    },
+    {
+      "split": "train",
+      "path": "Lib/traceback.py",
+      "bytes": 46325,
+      "sha256": "a96b7d5bfe46a8be9b90613b1555dbd795d51f46aec6b769af06cec465bee39e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/pgen2/driver.py",
+      "bytes": 5969,
+      "sha256": "57af5e220cd6c6b75e8dead2cea395ead2297dd98e398ad705ca2bce0e9e6594"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/shift_jis_2004.py",
+      "bytes": 1059,
+      "sha256": "d21c5930f21063ea78fea3b0f76dfb8fd92858d2a4a200064a52126a43dd1a99"
+    },
+    {
+      "split": "train",
+      "path": "Lib/typing.py",
+      "bytes": 118744,
+      "sha256": "be40a34a6fdb72a801c14bafaa2ac006c30b32f94e2ef4f6daafa0b658d93571"
+    },
+    {
+      "split": "train",
+      "path": "Lib/ctypes/_aix.py",
+      "bytes": 12505,
+      "sha256": "540e2821fa36981bde5c6ffb8f972474b06db4a37c1854c0e0e379b75d2b0fa3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/calltip.py",
+      "bytes": 7267,
+      "sha256": "3a723fdf88c0018dfadd19757142a643b01b785c6df17a50bbe21463663ab590"
+    },
+    {
+      "split": "train",
+      "path": "Lib/reprlib.py",
+      "bytes": 7148,
+      "sha256": "e177bc70da83a7fbcde6fd261dc15da34e8a20873b1cccd4f9a1f8f27cca3779"
+    },
+    {
+      "split": "train",
+      "path": "Lib/fractions.py",
+      "bytes": 38147,
+      "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/hex_codec.py",
+      "bytes": 1508,
+      "sha256": "fc5f0a31b59efe990b86efb98936769f33dd91d912ce55b49a5a4cfc516cd047"
+    },
+    {
+      "split": "train",
+      "path": "Lib/plistlib.py",
+      "bytes": 28342,
+      "sha256": "502ea7953e190f0bb03c6acec41c6ab54eb51bbdbd9d8e1c41e53a2d2191aebf"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/big5.py",
+      "bytes": 1019,
+      "sha256": "98fac6f86a20dd05da197e2058176ebfd47edee7074c3248f5f48fe0fb672d7c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/planet_and_moon.py",
+      "bytes": 2825,
+      "sha256": "cd2c5344b67dbe781cf4c7f0f1eb1b97e6d8a5bf50329bdaa4e42e7d390ea609"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/sorting_animate.py",
+      "bytes": 5053,
+      "sha256": "7d38adf061cecaf08edfbe8ebc194937f7f070a35e19641a472778f6d3a10927"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/reduction.py",
+      "bytes": 9512,
+      "sha256": "4999f8b9ae7b3e8a7f5de302612b4131498dc2e238a2c47f894905c1c63294fe"
+    },
+    {
+      "split": "train",
+      "path": "Lib/venv/__main__.py",
+      "bytes": 145,
+      "sha256": "722537c68c0622f8293d39bb6ab1288f3637d8dc45d6f9aae96e49af8145ca36"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/heap.py",
+      "bytes": 11626,
+      "sha256": "f6bb79bb99b9ae484935f0d68822e9603a1622dd0b6c4966c79db232a93ba614"
+    },
+    {
+      "split": "train",
+      "path": "Lib/importlib/readers.py",
+      "bytes": 327,
+      "sha256": "d0d57d118d64916f7e6edb04f8bd1a760a1abb879125899ef50a36d09ef54df4"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso2022_kr.py",
+      "bytes": 1053,
+      "sha256": "1c86362e17944f0bcf68db02f4995bdeea605867795fff7ab4079073f96705e4"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp856.py",
+      "bytes": 12423,
+      "sha256": "2e52ec5cb1eafa6739b5569b0b98ee89df5f7358b84ccdc8da64e86f017d359f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/asyncio/runners.py",
+      "bytes": 7159,
+      "sha256": "005535b70acf976133dda890b7c7f9076401fd7b532afeb27a1a68e863219072"
+    },
+    {
+      "split": "train",
+      "path": "Lib/tkinter/__init__.py",
+      "bytes": 173043,
+      "sha256": "46702a796a747466c8d9fc9517a1637695a0e15ce704f4e91683b263cf51859c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/paint.py",
+      "bytes": 1291,
+      "sha256": "81aa22d0da1d934cb47edfef1883f9fe8ef864c56d484f79f9ec4b46457d047e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/unittest/case.py",
+      "bytes": 57531,
+      "sha256": "45bac6d80a4fc3a0dea8340a80681e30b263f017b4a5002cb8f489a632e0f987"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lzma.py",
+      "bytes": 13277,
+      "sha256": "58fb9d2fdc8a8af7b25e218f17ea3b51bdfa53bdf40f440ab33c605974ca5c2e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/tooltip.py",
+      "bytes": 6665,
+      "sha256": "f2779d85a9a1ddf302364e9087ceacf270938f24f3c13f3332a1bdda0414d296"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xml/__init__.py",
+      "bytes": 557,
+      "sha256": "34296f728e7fe68cccb97a9f6edbf3bf3a686f44044c744fe85f207a92ed4811"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp1258.py",
+      "bytes": 13364,
+      "sha256": "672e05b51952a82c8dbd5603769195fcedf565e457bb86c0d5bae04955d04630"
+    },
+    {
+      "split": "train",
+      "path": "Lib/cgitb.py",
+      "bytes": 12421,
+      "sha256": "08bbcca13a431551da73a2144c13f21e68cb79ac82223fbe5e60fcf89ce10f9c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/queues.py",
+      "bytes": 12693,
+      "sha256": "f4721a323ab2981a172dd2b853d2cfeded696e9716fba340cf6e168f5ed95f83"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xml/etree/cElementTree.py",
+      "bytes": 82,
+      "sha256": "d0f57acab07fe4f9c116c3392d85946bac8e78608f409cea70005f16ea019b57"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/header.py",
+      "bytes": 24092,
+      "sha256": "4d9baa908ad5288dd8fad8cf20b3802ffac77ba1642727804a633b201c56e5ca"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_runscript.py",
+      "bytes": 777,
+      "sha256": "4264a834dc230d397725f398d905d0746321d543c56644e5c89af59fe3fedb61"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/pyshell.py",
+      "bytes": 62214,
+      "sha256": "18b4483344991b5912019d24176f3ac37683f643a5cb23286596351552a2f981"
+    },
+    {
+      "split": "train",
+      "path": "Lib/ast.py",
+      "bytes": 64260,
+      "sha256": "d16626aa5c054bcc45221e56f84e55051b046caf0f8be1fe4902ea71534fb735"
+    },
+    {
+      "split": "train",
+      "path": "Lib/crypt.py",
+      "bytes": 3913,
+      "sha256": "208df2ff33c19056345dcf5474abef1a58da799e2f3bab09d1d28b77ad3c623d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/ascii.py",
+      "bytes": 1248,
+      "sha256": "578aa1173f7cc60dad2895071287fe6182bd14787b3fbf47a6c7983dfe3675e3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_future.py",
+      "bytes": 547,
+      "sha256": "baba8cafb48dd9181a0e1f7b0f20b585ce2925e8f347e00b87407a256bb16663"
+    },
+    {
+      "split": "train",
+      "path": "Lib/hashlib.py",
+      "bytes": 9349,
+      "sha256": "6dbdebf270868b391080e21dc9687eddfaf321c965ad979f68d3f5c423c613ab"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/hz.py",
+      "bytes": 1011,
+      "sha256": "025a9531e3046e52d3e039c0be04f9a5a74651d7683a13c7c7ebd4c7dfb5996a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp950.py",
+      "bytes": 1023,
+      "sha256": "27811178b450731fc955b1247656a605d04e5ee98e0d585e4596b94b703a27f6"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/mime/audio.py",
+      "bytes": 3094,
+      "sha256": "856263b25a3384a7450a1a0b9869fb897b84f893b2e7147c7e045ae50d132cd3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso8859_5.py",
+      "bytes": 13015,
+      "sha256": "9961d96cc7b9fdf011ebcaaeaeca7b50b8670fadbd7b75fde66192f8c1f68f30"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xml/sax/handler.py",
+      "bytes": 15617,
+      "sha256": "64c7aae49f1dd382a7b9012610307bfa1d43a14a5dc09a5c8da30903f6805c3d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/mac_greek.py",
+      "bytes": 13721,
+      "sha256": "63016a323ddf98cb3aa9cfa78f3bab4768bedbfe9a5262a36a5aecb13d291f6e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/locale.py",
+      "bytes": 78599,
+      "sha256": "3988c5419552d5b9f0bef3695102376f79357f0f440e9cd1f32c501f966e6ef3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/pty.py",
+      "bytes": 6137,
+      "sha256": "ddbb1749387539c2929957c7ec1235fd201d7ec15d285fe5246e88b35c722a4a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/util.py",
+      "bytes": 1312,
+      "sha256": "91cfc9e882b1b67a166a8a98a139904c40d6d62efad754b9b344f91cf82e1495"
+    },
+    {
+      "split": "train",
+      "path": "Lib/warnings.py",
+      "bytes": 21902,
+      "sha256": "adb02ef44e1e9bf9286afbd4c807c4eabccef5fd07a8b1ec3f7c976dd5827d2f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso8859_8.py",
+      "bytes": 11036,
+      "sha256": "4cf9e8a8bbe04accb1c1a80853efb19ae0772d18f81e270adefc1b2386cb368e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/msilib/__init__.py",
+      "bytes": 17655,
+      "sha256": "d024165f8b2d90e2fb428348b2e9548dea43f3539d4dbf91e752bde5a4510c98"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/mime/text.py",
+      "bytes": 1394,
+      "sha256": "71c56a41675a36801259c9946f7b7bf838e6c29c453ba8c34d89401f2b972d6c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/mime/multipart.py",
+      "bytes": 1619,
+      "sha256": "8bf2beca6de95d66f12968380a428d3bb0a28a8a6ea2078da521511e1ed80a38"
+    },
+    {
+      "split": "train",
+      "path": "Lib/zoneinfo/_zoneinfo.py",
+      "bytes": 24674,
+      "sha256": "ebb9b679519a23252eb90541003a2fdbb3f2d7bc36713fd70672baa575dcdcb6"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/mac_iceland.py",
+      "bytes": 13498,
+      "sha256": "753cc1ac635caa7e1b4630fbcebef8db8db332c098154a5b11f652912bf64f37"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/two_canvases.py",
+      "bytes": 1119,
+      "sha256": "3300593114fb9286af9360cc9d871a40e5dcbea4aedc24b832607d1dd71c7b96"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp1257.py",
+      "bytes": 13374,
+      "sha256": "d9149d2925b3f719809ef2297e541461079f15c658af207a3e498be314ab2c6b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/utf_32_le.py",
+      "bytes": 930,
+      "sha256": "9134b91047d85b442898d59effe23e7e0cf4167ca341ae31119a731dbf880a7b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/errors.py",
+      "bytes": 3814,
+      "sha256": "dbfb4bbfc85e9d556d3385dc6356518846d8a122bc643b171ea61b6e8dc42c8b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_util.py",
+      "bytes": 308,
+      "sha256": "300f627fc2199deb246ec793ef47b032de742d763a4170c8bb15e19ccbf602a5"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_dict.py",
+      "bytes": 3760,
+      "sha256": "38f460596ebfb64046aab3d9a65935bd4c76a470118fb7d10a088dc0ecdc53ea"
+    },
+    {
+      "split": "train",
+      "path": "Lib/wsgiref/__init__.py",
+      "bytes": 657,
+      "sha256": "c30e144025a63d267778d92f2f066fa592b476e789d888f79b96c059bf0bef60"
+    },
+    {
+      "split": "train",
+      "path": "Lib/contextlib.py",
+      "bytes": 27637,
+      "sha256": "8b7a477f978a8532852fd81e241c78182516bc4975d672d580a5848a76e11eb6"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/__init__.py",
+      "bytes": 5884,
+      "sha256": "78c4744d407690f321565488710b5aaf6486b5afa8d185637aa1e7633ab59cd8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/logging/handlers.py",
+      "bytes": 62084,
+      "sha256": "898d5a38cbf79d70ea677294047245126c66dd98d91b15b4150300db47193992"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_operator.py",
+      "bytes": 3426,
+      "sha256": "023872fe9f03a25387cf2c17fc950cf0f990353df66e603c3a1cd3199dbccd86"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_asserts.py",
+      "bytes": 984,
+      "sha256": "4c77972812cb5ec0a72afbce3e1d618c27ef7b239329c5c952c2bcbe77dba5dd"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_urllib.py",
+      "bytes": 8367,
+      "sha256": "3d1c04d976ff4d2841025a785aaab0cc4ee06c9c9b4e09d1e2456949fa273856"
+    },
+    {
+      "split": "train",
+      "path": "Lib/http/client.py",
+      "bytes": 57228,
+      "sha256": "d78f92c3b6e5aa778d2ec8ef7faa14d6005a2ba7784d9e69fd872ecc81287774"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_zoomheight.py",
+      "bytes": 999,
+      "sha256": "6300aa47014a5c2dfc9bc0d6c3fb234dff4e4b60a6527d4cdfbb8c416f99df44"
+    },
+    {
+      "split": "train",
+      "path": "Lib/asyncio/__init__.py",
+      "bytes": 1220,
+      "sha256": "61102f2b5f8fb832f0558cb66391f227970b3dd34ea2a621455587b4295e89a1"
+    },
+    {
+      "split": "train",
+      "path": "Lib/urllib/response.py",
+      "bytes": 2361,
+      "sha256": "7e6c3b6d7a95f0d74f5968f51a87adae8a51bf42390cdfec98c7a99203e7bb76"
+    },
+    {
+      "split": "train",
+      "path": "Lib/http/__init__.py",
+      "bytes": 8308,
+      "sha256": "17f4f6832cfc84b5b9600414bab80b77e67ccb611bdfed10a3f2beca9d0d568b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/queue.py",
+      "bytes": 11496,
+      "sha256": "f6c37fc37cd7440979f7d22d40ee818fa3b714c573610c08fa52911d541193f0"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_help_about.py",
+      "bytes": 5904,
+      "sha256": "47663dfbcddced35ad97631cebb690a30ab3aa724bde0a7174d11290ac79eb02"
+    },
+    {
+      "split": "train",
+      "path": "Lib/argparse.py",
+      "bytes": 101155,
+      "sha256": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso8859_10.py",
+      "bytes": 13589,
+      "sha256": "54c886b41819ebb7f4fb34b8dbae1c45f4fc0864f019ecd772676ccfac5fae7b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/mime/base.py",
+      "bytes": 914,
+      "sha256": "9a7b36653b5657525a0aeeaa72d4a0b09f598e6edc29c139c2dc2612b7d29fb8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/koi8_u.py",
+      "bytes": 13762,
+      "sha256": "d449f9858e357fa8c2edbd4b9fe739337e9f201cac3ded20f99bfcecd4970ff7"
+    },
+    {
+      "split": "train",
+      "path": "Lib/__hello__.py",
+      "bytes": 227,
+      "sha256": "a8ce70b199497950f0f06def93115a6814daf1f961934457f59046909901487f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/mimetypes.py",
+      "bytes": 22963,
+      "sha256": "549ea32a52d8012a423bc20b93cad31af0b9d69ae6610e34095d4dd220b0eaf7"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_tooltip.py",
+      "bytes": 5385,
+      "sha256": "b9a82e57761bbca3d4e07193652e8294895765092ef8a651f4dcf63acec7f153"
+    },
+    {
+      "split": "train",
+      "path": "Lib/sre_constants.py",
+      "bytes": 232,
+      "sha256": "87013dc0b349c2c044100f70a8daa9d713e60a527e26f6ab8ee1fc978a6d3234"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/btm_utils.py",
+      "bytes": 9945,
+      "sha256": "c0653eb497a1a48195dd9c4ecbbf87e4eab31188be29ab1640e353209741588c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xmlrpc/__init__.py",
+      "bytes": 38,
+      "sha256": "87ad5c8954dd56fbbca04517bf87477ff4dce575170c7dd1281d7ef1f4214ac8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_query.py",
+      "bytes": 15454,
+      "sha256": "632c2dc13a158a5902e5b758166151ffa377db7f5a0c368bc3b0741a237876c3"
+    },
+    {
+      "split": "train",
+      "path": "Lib/token.py",
+      "bytes": 2511,
+      "sha256": "1a4d994ce9744f4bfe2d964fc24d112a1e76796a08c2e45a2d73c82a8587f922"
+    },
+    {
+      "split": "train",
+      "path": "Lib/pprint.py",
+      "bytes": 24158,
+      "sha256": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203"
+    },
+    {
+      "split": "train",
+      "path": "Lib/contextvars.py",
+      "bytes": 129,
+      "sha256": "5ed260be8d1f4fe92261b7810b4bb1e8539c42093d7493f677d076e1a87f459a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/graphlib.py",
+      "bytes": 9656,
+      "sha256": "7bd338c5a475d1101064603d3baa5507446d3c5e73f741f6d6e77c6204c1eb65"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_raise.py",
+      "bytes": 2926,
+      "sha256": "c38ffec5862597ee8f9dac50385af943ee312bfc394366be08b2fc12563ca1a5"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/macosx.py",
+      "bytes": 9290,
+      "sha256": "e6c687754bb60cd1015a413073b4d85b5e5bc7993c1acbfbc92d70600a83132e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/pyparse.py",
+      "bytes": 19864,
+      "sha256": "21c6bf43370998d5a5a6670f7b13409335e9a2c1a350ed586bbe63be5f226648"
+    },
+    {
+      "split": "train",
+      "path": "Lib/fileinput.py",
+      "bytes": 15714,
+      "sha256": "b0cd2a3f01c96f594b6038e52bd83d489bfa081cc757103c70aab4e5b2c4fe1f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp863.py",
+      "bytes": 34252,
+      "sha256": "a3d57f61fce1b98fc81ea8e4ebebaf402fae40bbcdd35d4b8297b9bb49a79aa2"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixer_util.py",
+      "bytes": 15206,
+      "sha256": "306d0b2ea8169bdca711c6a31c0b1a3ce710d38ae2b6568ef519aa38451af608"
+    },
+    {
+      "split": "train",
+      "path": "Lib/tkinter/messagebox.py",
+      "bytes": 3861,
+      "sha256": "cdbf655c66778a19f0e25754a5f198a850c8bd958ce651e8fe4b2b52ad7f9c63"
+    },
+    {
+      "split": "train",
+      "path": "Lib/unittest/suite.py",
+      "bytes": 13512,
+      "sha256": "ed2da92bc9f97c53403ee2d3d12cc53b16a96e85d596ebc887b5a93458f3f6bc"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_configdialog.py",
+      "bytes": 55389,
+      "sha256": "56685b99d406c974ffce84260b08b06476b1e98f701d0675c378d86c8f19f579"
+    },
+    {
+      "split": "train",
+      "path": "Lib/platform.py",
+      "bytes": 43352,
+      "sha256": "319598df55049db8e83954141ea4e87bb878e45a7fa2ae25d5788cfae625f2d2"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/pgen2/pgen.py",
+      "bytes": 13830,
+      "sha256": "8fe2ac7e0303f0110d75832d746e6661fcd5373fa498d929163f557fd1027434"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_numliterals.py",
+      "bytes": 768,
+      "sha256": "1c4dd0f7881999abde6cf4d232836fa3e55fc41a7d5aa2b9866092f65707db7f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_renames.py",
+      "bytes": 2221,
+      "sha256": "8b71472317bf3adabf819e665c725d03e3064baa45f6ffbfd78cca83eaa46e8d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp857.py",
+      "bytes": 33908,
+      "sha256": "8d1b769058bfccdb3c6c70c49a104f5081a2fcc9fad68f7b5eb3e4f67f0b33da"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/zoomheight.py",
+      "bytes": 4203,
+      "sha256": "5f6ff83cb0df3ee5e7d997ffe23efb341b994bfbaf00b79a4832d54231a095dd"
+    },
+    {
+      "split": "train",
+      "path": "Lib/_markupbase.py",
+      "bytes": 14653,
+      "sha256": "cb14dd6f2e2439eb70b806cd49d19911363d424c2b6b9f4b73c9c08022d47030"
+    },
+    {
+      "split": "train",
+      "path": "Lib/zipapp.py",
+      "bytes": 7543,
+      "sha256": "56e098b62cef6c39944bb898326dd920b70be461fe644139e2b699977d2997a1"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_run.py",
+      "bytes": 15756,
+      "sha256": "3cbd9ab33ef7ad8e575f798cc205988d5f106d8be0df20e12b794394c3342b9e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_calltip.py",
+      "bytes": 13658,
+      "sha256": "a67efd1c92e824321254f615d35a72508ee09d75e1058c3d01ad7d8bf3be1ebf"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_pyshell.py",
+      "bytes": 4965,
+      "sha256": "ff47aecd0657edbd7bc920473fe2e55b0bb0db6f347dc52f5e81b767897d3bc5"
+    },
+    {
+      "split": "train",
+      "path": "Lib/ssl.py",
+      "bytes": 50904,
+      "sha256": "039a0e3f1782e14824b1624c7ffefc2de31714b4a9994424be45a4271966097c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_browser.py",
+      "bytes": 8420,
+      "sha256": "bdfd3bd9ab02ee535e77f3233920f80891eb84d7042f7db381afc7766b3702eb"
+    },
+    {
+      "split": "train",
+      "path": "Lib/importlib/metadata/_meta.py",
+      "bytes": 1590,
+      "sha256": "bd3504040497cd049e6b529bde0b461f63cd2be3070f2d0815d4dd7609b266c8"
+    },
+    {
+      "split": "train",
+      "path": "Lib/struct.py",
+      "bytes": 257,
+      "sha256": "9c231f9497caf513a22dee8f790b07f969b0e45854a0bdd6dd84b492e08c2856"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/debugger.py",
+      "bytes": 20991,
+      "sha256": "6e595d5a388e46b6b6e24490e970a3d355ec116a16a064bfca6ed86d4b17dcb4"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/__init__.py",
+      "bytes": 314,
+      "sha256": "5f465277c96c107a5af544b0a962561f97cb0bfd75906d9bf9741450ed02b0e1"
+    },
+    {
+      "split": "train",
+      "path": "Lib/concurrent/futures/process.py",
+      "bytes": 35854,
+      "sha256": "66b4fe880563a604ac4a094b72c6535b56b3bb8b14f4b6025705d53d28816fba"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_basestring.py",
+      "bytes": 320,
+      "sha256": "d041443d6499a735bb78fec9da1bf33b3d034b5192c98bc273b16a44692fc88f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/re/_constants.py",
+      "bytes": 5930,
+      "sha256": "fa4fdb200f238f9e7817b63892b0d69833d8165134801e775e10cc113348a375"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_pathbrowser.py",
+      "bytes": 2422,
+      "sha256": "a7d9c5085ff5c64232897f6ee0a09258a41a35f153f47ff0f3b8fa97ec67be9e"
+    },
+    {
+      "split": "train",
+      "path": "Lib/logging/__init__.py",
+      "bytes": 83437,
+      "sha256": "43f86bbc08fdd5c7b6e697abffe1381f534a92bb32e1f1aee8360d6a142592a1"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/fixes/fix_repr.py",
+      "bytes": 613,
+      "sha256": "d16930b7ef8577747cfef602aba854c64ce85d4ae1e54a18a456eaa202643e3d"
+    },
+    {
+      "split": "train",
+      "path": "Lib/asyncio/staggered.py",
+      "bytes": 6287,
+      "sha256": "29a327773cf367528107b13117f1a63c75bf43255f44f832d18681337c532828"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/pgen2/grammar.py",
+      "bytes": 5552,
+      "sha256": "4898d446d6ae73f7259a3f91839eca1a3380670a9f378b80780707f714fad17c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/mock_tk.py",
+      "bytes": 11693,
+      "sha256": "7d60a26e82fd0469a95e02c2adda6607363a51ab67d5851cc323a58a595f74a7"
+    },
+    {
+      "split": "train",
+      "path": "Lib/curses/__init__.py",
+      "bytes": 3369,
+      "sha256": "d8730e360dd00ec046bdd85cae41fe83c907c6ae3716a964158fce8f31ab28b0"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso8859_2.py",
+      "bytes": 13404,
+      "sha256": "2b57cab6111cae9021505e3ae1b2adbbfc344ec48165fda322f6b069fbb18adc"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/tkinter_testing_utils.py",
+      "bytes": 2333,
+      "sha256": "ece147cef65152a54b0a3d4319bdf8ed82d9a6310273b0056cc17a2de4d744cd"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/__main__.py",
+      "bytes": 67,
+      "sha256": "c7b09f90e66dea194ad63dc02c6425dff977d16f1f21a157b7475905c219a707"
+    },
+    {
+      "split": "train",
+      "path": "Lib/pathlib.py",
+      "bytes": 51052,
+      "sha256": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/context.py",
+      "bytes": 11673,
+      "sha256": "63f15d3169f4453eb80af4ce673a193a0670941206673ab5192ea16a17e8419f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/random.py",
+      "bytes": 34683,
+      "sha256": "0693d4ded36916f5b07d6c395cc331dbf1011bb70e90daaa29eaa32490a09425"
+    },
+    {
+      "split": "train",
+      "path": "Lib/xml/dom/__init__.py",
+      "bytes": 4019,
+      "sha256": "b415a6f3d3663c3ac332ee4a0f4213eadad9281508dc97410e258a03633b063a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/glob.py",
+      "bytes": 8732,
+      "sha256": "c9e5f9ae0752660ede63328a456f58f87c29500b31f58c1b813458b00fceb6d5"
+    },
+    {
+      "split": "train",
+      "path": "Lib/multiprocessing/spawn.py",
+      "bytes": 9644,
+      "sha256": "ebf9fa40eb622384c37690d8c78e7208744df031155ab4ceedab0fc791a1669b"
+    },
+    {
+      "split": "train",
+      "path": "Lib/sched.py",
+      "bytes": 6351,
+      "sha256": "56588f00a68ef953014f41baf36e0dbb7ed7793f8aa883ebcb1a8bd3787c06a6"
+    },
+    {
+      "split": "train",
+      "path": "Lib/getopt.py",
+      "bytes": 7488,
+      "sha256": "0ce875700c8798193b8e2748f7a27fc542cc4d525a1e6fc403767450ec92be99"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp932.py",
+      "bytes": 1023,
+      "sha256": "99748e28113d2d49f5d666b49b78accd2c6e10a7852f7dd6dece9b5b71aa83c4"
+    },
+    {
+      "split": "train",
+      "path": "Lib/copyreg.py",
+      "bytes": 7614,
+      "sha256": "c8eda41f05c6bf95a4da4726a530409d2485ae060b8d019b3a8034389a15d3e9"
+    },
+    {
+      "split": "train",
+      "path": "Lib/email/mime/application.py",
+      "bytes": 1321,
+      "sha256": "b82a944ccba03e7e7eec46232e50ffe4ce2c32f4b0e26662e6bde30d533584ae"
+    },
+    {
+      "split": "train",
+      "path": "Lib/sre_parse.py",
+      "bytes": 229,
+      "sha256": "c4929134532306081918f185c99305c6f55213bc16b32f8c259bc60f7f81e810"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/runscript.py",
+      "bytes": 8273,
+      "sha256": "b92740fddc7b1d603b1736a135bd15518081f20c0db1e1a779cab715ee9120fe"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/idle_test/test_codecontext.py",
+      "bytes": 16082,
+      "sha256": "84e6b890b22b2abcc0865c691162b93c6ffb9b4e17f05011bdaffa770a52fcf0"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/iso2022_jp_3.py",
+      "bytes": 1061,
+      "sha256": "3aceaa5661909de14e2861d864443b8472460ce39b99cce5c6965346d47aa5ac"
+    },
+    {
+      "split": "train",
+      "path": "Lib/lib2to3/__init__.py",
+      "bytes": 156,
+      "sha256": "5373a81ab198cda8e95652dff46ecfee197a0b8901e8432ab448d97b8bc37f87"
+    },
+    {
+      "split": "train",
+      "path": "Lib/idlelib/dynoption.py",
+      "bytes": 1993,
+      "sha256": "29933f56722b2efb5cf451825a7fe50f357983e68f6a261afdf89b52f778e488"
+    },
+    {
+      "split": "train",
+      "path": "Lib/re/_parser.py",
+      "bytes": 41201,
+      "sha256": "a51a85b37cf3f44ba7ff25754da5f31306e4ccfa6eb3c017f9d37bdf4e770840"
+    },
+    {
+      "split": "train",
+      "path": "Lib/concurrent/futures/_base.py",
+      "bytes": 22833,
+      "sha256": "8c6d5f09f7c535d40fa1c30ebfcb35e0601c2abf32286a82cf151af7ddf72473"
+    },
+    {
+      "split": "train",
+      "path": "Lib/tomllib/_re.py",
+      "bytes": 2943,
+      "sha256": "75b8e0e428594f6dca6bdcfd0c73977ddb52a4fc147dd80c5e78fc34ea25cbec"
+    },
+    {
+      "split": "train",
+      "path": "Lib/turtledemo/bytedesign.py",
+      "bytes": 4248,
+      "sha256": "6deeee99e0ddb4ed29a648f95d4d33e9f3292c21dbecec301337c22a605a280f"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/cp860.py",
+      "bytes": 34681,
+      "sha256": "2dfae7e31d3d9aa3013cff44a4d7ad842f257ac63765a9998436701b629cd86a"
+    },
+    {
+      "split": "train",
+      "path": "Lib/encodings/punycode.py",
+      "bytes": 6883,
+      "sha256": "34edc8fb1c50e4d1cbaa1e008bb491cd7c12116c316e51974f333fe7b628eb7c"
+    },
+    {
+      "split": "val",
+      "path": "Lib/sysconfig.py",
+      "bytes": 31617,
+      "sha256": "40f09968e5c02b87bfa14e8abe96ec958bea98aa9bb2221e510e10c7de20412e"
+    },
+    {
+      "split": "val",
+      "path": "Lib/unittest/__main__.py",
+      "bytes": 472,
+      "sha256": "ff6b9a100d32001715b40d61bc4d613623b139edb1fdc3566427b83c331caae3"
+    },
+    {
+      "split": "val",
+      "path": "Lib/idlelib/idle_test/test_tree.py",
+      "bytes": 1752,
+      "sha256": "62ae68d64105485107e8173f94ce09739f276004bc8fa65efa5add2c6188e166"
+    },
+    {
+      "split": "val",
+      "path": "Lib/encodings/quopri_codec.py",
+      "bytes": 1525,
+      "sha256": "502a213c34c05a94ed063ee03f47680bd6efbb35036e06fb4dc809bf398cfa64"
+    },
+    {
+      "split": "val",
+      "path": "Lib/idlelib/idle_test/test_debugobj.py",
+      "bytes": 1611,
+      "sha256": "5427a574cfcfd36a48e365f6f8864b226ee8d7eb48702ff1496570302b1d9acc"
+    },
+    {
+      "split": "val",
+      "path": "Lib/email/charset.py",
+      "bytes": 17063,
+      "sha256": "a90653f13a4dc5eb3205079dda1d62561a8bf9a7b45585f5dbf90aa31a966680"
+    },
+    {
+      "split": "val",
+      "path": "Lib/encodings/utf_7.py",
+      "bytes": 946,
+      "sha256": "9ff32314f4f1fa074f206bbf7fdb851504e5313128636d73b4bf75b886e4a87d"
+    },
+    {
+      "split": "val",
+      "path": "Lib/concurrent/futures/__init__.py",
+      "bytes": 1583,
+      "sha256": "9b597f6de7da771109ca7bf96a1af5ea4d5fda69b27b39312d34966d987f73cd"
+    },
+    {
+      "split": "val",
+      "path": "Lib/idlelib/idle_test/mock_idle.py",
+      "bytes": 1943,
+      "sha256": "637d74d26089c582fb784c2920f5bcb41e5b1fc8b9e0931ddc1cc8d92becbff4"
+    },
+    {
+      "split": "val",
+      "path": "Lib/encodings/ptcp154.py",
+      "bytes": 14015,
+      "sha256": "0eabcb2c287d335e86b71b0abe5718bd6ddc9aaee234f0f0f2363845d2926d8d"
+    },
+    {
+      "split": "val",
+      "path": "Lib/ftplib.py",
+      "bytes": 34735,
+      "sha256": "d46af0c591299d304747c661da2fd4fe417cb7e057eee56a1789c54e2ce083bd"
+    },
+    {
+      "split": "val",
+      "path": "Lib/importlib/metadata/_collections.py",
+      "bytes": 743,
+      "sha256": "089d0e4c21c88d6034648552e2fa0e440b27d91e11d9c40112d3ec6442690126"
+    },
+    {
+      "split": "val",
+      "path": "Lib/xml/sax/saxutils.py",
+      "bytes": 12255,
+      "sha256": "3fe2cdb6386e0c4d42d37c657bbecb78b69c57aedb1610dbd8bf4043944130ab"
+    },
+    {
+      "split": "val",
+      "path": "Lib/lib2to3/fixes/fix_ne.py",
+      "bytes": 571,
+      "sha256": "4f9cb1388ba86f29422d20979d3423fdf3541ba35a17ed44d6f4a517ff784ecd"
+    },
+    {
+      "split": "val",
+      "path": "Lib/pydoc.py",
+      "bytes": 112903,
+      "sha256": "eaff7a02820dcde3d1ed4232bd4f0bd9727439a820dc5ea57a0d3cabbfe91dfe"
+    },
+    {
+      "split": "val",
+      "path": "Lib/multiprocessing/process.py",
+      "bytes": 12139,
+      "sha256": "67f0c2a7a3a83c92dd024705bac18619a2e123c9df77c414beb81035ea4a0e18"
+    },
+    {
+      "split": "val",
+      "path": "Lib/dis.py",
+      "bytes": 30209,
+      "sha256": "f6f02f5966fed0b1ce95768dc59d7905c64f60f454d79eed67fbeaa724069031"
+    },
+    {
+      "split": "val",
+      "path": "Lib/idlelib/grep.py",
+      "bytes": 7521,
+      "sha256": "f30014ca750f79c7742bbe9d363368a6fa8b484112dc5a1450f858792a1d2fb1"
+    },
+    {
+      "split": "val",
+      "path": "Lib/zipfile/__main__.py",
+      "bytes": 58,
+      "sha256": "e418cdbb27adf0063e3cec28179ac6b7bdb6ac743bb49d157f450551fcf38be2"
+    },
+    {
+      "split": "val",
+      "path": "Lib/encodings/cp720.py",
+      "bytes": 13686,
+      "sha256": "395496001271b92efe5df07fc0ae7c3410d1dd2bdfebbd3e4d8e806c8166beb0"
+    }
+  ]
+}

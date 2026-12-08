@@ -1,0 +1,45 @@
+{
+  "steps": 400,
+  "batch": 16,
+  "context": 128,
+  "n_layers": 4,
+  "n_heads": 4,
+  "learning_rate": 0.001,
+  "init_seed": 42,
+  "windows_seed": 43,
+  "train_tokens": 752124,
+  "val_tokens": 83009,
+  "val_windows": 20,
+  "target_tokens_per_model": 819200,
+  "bpe_merges": 1500,
+  "bpe_sha256": "7f88f759e217ef90b7fb5a94732b4a6a78adf4f2fd7eb061108cfa1c28b57da3",
+  "device": "cpu",
+  "threads": 4,
+  "torch_version": "2.15.0+cpu",
+  "models": [
+    {
+      "width": 64,
+      "n_params": 404736,
+      "initial_val_loss": 7.341918277740478,
+      "final_val_loss": 5.333368396759033,
+      "final_val_perplexity": 207.13451160806352,
+      "elapsed_seconds": 36.56168505101232
+    },
+    {
+      "width": 128,
+      "n_params": 1202688,
+      "initial_val_loss": 7.355928516387939,
+      "final_val_loss": 5.1734367370605465,
+      "final_val_perplexity": 176.5204505959771,
+      "elapsed_seconds": 55.2168188939977
+    },
+    {
+      "width": 256,
+      "n_params": 3978240,
+      "initial_val_loss": 7.378939628601074,
+      "final_val_loss": 5.983166027069092,
+      "final_val_perplexity": 396.69432705157476,
+      "elapsed_seconds": 126.12524092700914
+    }
+  ]
+}
