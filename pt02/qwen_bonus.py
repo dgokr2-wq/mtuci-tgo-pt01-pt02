@@ -48,9 +48,16 @@ def score(model, tokenizer, prefix_word, words, chunk_length=256):
 
 
 @torch.inference_mode()
-def greedy(model, prompt_ids, max_new_tokens, eos_ids, use_cache):
-    seq = prompt_ids
-    step_ids = prompt_ids
+def generate(model, prompt_ids, max_new_tokens, temperature=1.0, top_p=None,
+             *, use_cache=True, seed=42):
+    if temperature < 0 or (top_p is not None and not 0 < top_p <= 1):
+        raise ValueError("Нужны temperature >= 0 и 0 < top_p <= 1")
+    if prompt_ids.ndim != 2 or prompt_ids.size(0) != 1 or not prompt_ids.size(1):
+        raise ValueError("Нужна одна непустая затравка")
+    eos = model.generation_config.eos_token_id
+    eos = set(eos if isinstance(eos, (list, tuple)) else ([] if eos is None else [eos]))
+    rng = torch.Generator(device=prompt_ids.device).manual_seed(seed)
+    seq = step_ids = prompt_ids
     past = None
     new_ids = []
     for _ in range(max_new_tokens):
@@ -59,10 +66,23 @@ def greedy(model, prompt_ids, max_new_tokens, eos_ids, use_cache):
             past = out.past_key_values
         else:
             out = model(seq, use_cache=False, logits_to_keep=1)
-        step_ids = out.logits[:, -1:].argmax(dim=-1)
-        nxt = step_ids.item()
+        logits = out.logits[0, -1]
+        if temperature == 0:
+            token = logits.argmax()
+        else:
+            logits = logits / temperature
+            if top_p is not None:
+                values, order = logits.sort(descending=True)
+                probs = values.softmax(dim=0)
+                excluded = (probs.cumsum(0) - probs) >= top_p
+                allowed = values.masked_fill(excluded, float("-inf")).softmax(dim=0)
+                token = order[torch.multinomial(allowed, 1, generator=rng)[0]]
+            else:
+                token = torch.multinomial(logits.softmax(dim=0), 1, generator=rng)[0]
+        step_ids = token.reshape(1, 1)
+        nxt = token.item()
         new_ids.append(nxt)
-        if nxt in eos_ids:
+        if nxt in eos:
             break
         if not use_cache:
             seq = torch.cat((seq, step_ids), dim=1)
@@ -99,25 +119,24 @@ def main():
 
     if not args.score_only:
         prompt_ids = tokenizer(PROMPT, return_tensors="pt").input_ids
-        eos = model.generation_config.eos_token_id
-        eos = set(eos if isinstance(eos, list) else ([] if eos is None else [eos]))
         with torch.inference_mode():
-            reference = model.generate(prompt_ids, do_sample=False, max_new_tokens=30,
+            reference = model.generate(prompt_ids, attention_mask=torch.ones_like(prompt_ids),
+                                       do_sample=False, max_new_tokens=30,
                                        pad_token_id=tokenizer.eos_token_id)
         ref_ids = reference[0, prompt_ids.size(1):].tolist()
-        ours_ids = greedy(model, prompt_ids, 30, eos, use_cache=True)
+        ours_ids = generate(model, prompt_ids, 30, temperature=0)
         save("greedy_check.json", dict(model=MODEL, prompt=PROMPT, prompt_ids=prompt_ids[0].tolist(),
                                       ours_ids=ours_ids, hf_ids=ref_ids, match=ours_ids == ref_ids))
         print("Parity:", ours_ids == ref_ids, "tokens:", len(ours_ids), flush=True)
         if ours_ids != ref_ids:
             raise RuntimeError("Ручная генерация не совпала с эталоном")
 
-        greedy(model, prompt_ids, 5, eos, use_cache=False)
+        generate(model, prompt_ids, 5, temperature=0, use_cache=False)
         times = {True: [], False: []}
         for _ in range(3):
             for cached in (True, False):
                 start = time.perf_counter()
-                ids = greedy(model, prompt_ids, 30, eos, use_cache=cached)
+                ids = generate(model, prompt_ids, 30, temperature=0, use_cache=cached)
                 times[cached].append(time.perf_counter() - start)
                 if ids != ref_ids:
                     raise RuntimeError("При измерении получилась другая последовательность")
@@ -131,7 +150,8 @@ def main():
 
     observed = validation[:args.words]
     qwen = score(model, tokenizer, corpus[split - 1], observed)
-    save("qwen_eval.json", dict(words=len(observed), qwen=qwen))
+    if not args.merge_eval:
+        save("qwen_eval.json", dict(words=len(observed), qwen=qwen))
     if args.merge_eval:
         evaluation["qwen"] = qwen
         args.merge_eval.write_text(json.dumps(evaluation, ensure_ascii=False, indent=2) + "\n",

@@ -27,7 +27,6 @@ CHUNKS = re.compile(rb"[a-zA-Z_][a-zA-Z_0-9]*|[0-9]+|[ \t]+|\r?\n|.", re.S)
 PROMPTS = ("def clamp(value, lower, upper):\n",
            "def count_items(items):\n    result = {}\n    for item in items:\n",
            "class Record:\n    def __init__(self, value):\n")
-# Each synthetic task chooses between one expected and one contrastive continuation.
 PROBES = {
     "indent": [
         ("def normalize(value):\n", "    return", "return    "),
@@ -63,7 +62,6 @@ def load_files(archive):
             if (member.isfile() and name.startswith("Lib/") and name.endswith(".py")
                     and member.size and "test" not in name.split("/")):
                 candidates.append((name, source.extractfile(member).read()))
-    # Hash ordering samples across modules instead of selecting the alphabetical prefix.
     files, nbytes, seen = [], 0, set()
     for name, data in sorted(candidates, key=lambda item: hashlib.sha256(
             (str(SEED) + item[0]).encode()).digest()):
