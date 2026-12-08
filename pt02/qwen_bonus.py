@@ -28,14 +28,12 @@ def score(model, tokenizer, prefix_word, words, chunk_length=256):
                         return_tensors="pt")
     ids = encoded.input_ids
     offsets = encoded.offset_mapping[0].tolist()
-    # Отложенный текст начинается с границы после последнего слова train.
-    # Начальный пробел относится к отложенной части, а не к префиксу.
+    # Пробел после префикса относится к проверочному тексту.
     prefix_length = next(i for i, (_, end) in enumerate(offsets) if end > len(prefix_word))
     if prefix_length < 1 or offsets[prefix_length][0] < len(prefix_word):
         raise ValueError("Токенизация пересекла границу обучающего префикса")
     total, cache = 0.0, None
-    # В каждом блоке предсказываем следующие токены, включая первый токен
-    # следующего блока. Префикс даёт контекст, но не оценивается.
+    # Последний логит блока оценивает первый токен следующего.
     for start in range(0, ids.size(1) - 1, chunk_length):
         end = min(start + chunk_length, ids.size(1) - 1)
         out = model(ids[:, start:end], past_key_values=cache, use_cache=True)
@@ -114,7 +112,6 @@ def main():
         if ours_ids != ref_ids:
             raise RuntimeError("Ручная генерация не совпала с эталоном")
 
-        # Прогрев без кэша. Медиана трех измерений каждого режима на одних токенах.
         greedy(model, prompt_ids, 5, eos, use_cache=False)
         times = {True: [], False: []}
         for _ in range(3):

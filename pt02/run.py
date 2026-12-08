@@ -28,7 +28,6 @@ def words_from(text):
 
 
 def load_corpus():
-    # Общий кеш с pt01, но pt02 также работает после запуска из чистой копии.
     cache = HERE.parent / "pt01" / "corpus.txt"
     if not cache.is_file():
         cache = HERE / "corpus.txt"
@@ -150,7 +149,7 @@ class Decoder(nn.Module):
                 if top_p is not None:
                     ordered, order = logits.sort(descending=True)
                     probs = ordered.softmax(dim=0)
-                    # Сохраняем также токен, на котором накопленная масса достигла p.
+                    # Оставляем токен, на котором сумма впервые достигает p.
                     excluded = (probs.cumsum(0) - probs) >= top_p
                     selected = ordered.masked_fill(excluded, float("-inf")).softmax(dim=0)
                     nxt = order[torch.multinomial(selected, 1, generator=rng).item()]
@@ -185,7 +184,6 @@ def loss_on(model, x, y):
 @torch.no_grad()
 def full_evaluation(model, tokenizer, train_words, val_words, count, device):
     observed = val_words[:count]
-    # Обе модели оценивают все одни и те же слова с одинаковой границей текста.
     previous = train_words[-1]
     ctx = [previous] + observed
     vocab = set(train_words)
