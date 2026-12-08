@@ -1,0 +1,23 @@
+{
+  "words": 2000,
+  "bigram": {
+    "alpha": 0.01,
+    "tokens": 2000,
+    "nats_total": 16318.951208526309,
+    "nats_per_word": 8.159475604263154,
+    "ppl_per_word": 3496.352650522283
+  },
+  "tiny": {
+    "tokens": 3678,
+    "nats_total": 15128.02239227295,
+    "nats_per_word": 7.564011196136475,
+    "ppl_per_word": 1927.5618558147967
+  },
+  "qwen": {
+    "model": "Qwen/Qwen3-0.6B-Base",
+    "tokens": 3870,
+    "nats_total": 11243.244506835938,
+    "nats_per_word": 5.621622253417969,
+    "ppl_per_word": 276.3373089559983
+  }
+}
