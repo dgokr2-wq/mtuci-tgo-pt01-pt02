@@ -15,8 +15,6 @@ import torch
 from torch.nn import functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from run import load_corpus
-
 MODEL = "Qwen/Qwen3-0.6B-Base"
 PROMPT = "Князь Андрей вошел в комнату и"
 
@@ -45,6 +43,12 @@ def score(model, tokenizer, prefix_word, words, chunk_length=256):
     nats_per_word = total / len(words)
     return dict(model=MODEL, tokens=ids.numel() - prefix_length, nats_total=total,
                 nats_per_word=nats_per_word, ppl_per_word=math.exp(nats_per_word))
+
+
+def load_qwen(model_path=MODEL):
+    tokenizer = AutoTokenizer.from_pretrained(model_path)
+    model = AutoModelForCausalLM.from_pretrained(model_path, dtype=torch.float32).eval()
+    return model, tokenizer
 
 
 @torch.inference_mode()
@@ -90,6 +94,8 @@ def generate(model, prompt_ids, max_new_tokens, temperature=1.0, top_p=None,
 
 
 def main():
+    from run import load_corpus
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-path", default=MODEL, help="HF id или локальная папка весов")
     parser.add_argument("--output", type=Path, default=Path("qwen_results"))
@@ -109,8 +115,7 @@ def main():
         evaluation = json.loads(args.merge_eval.read_text(encoding="utf-8"))
         if evaluation.get("words") != args.words:
             parser.error("--words должно совпадать с полем words готового eval.json")
-    tokenizer = AutoTokenizer.from_pretrained(args.model_path)
-    model = AutoModelForCausalLM.from_pretrained(args.model_path, dtype=torch.float32).eval()
+    model, tokenizer = load_qwen(args.model_path)
     args.output.mkdir(parents=True, exist_ok=True)
 
     def save(name, value):

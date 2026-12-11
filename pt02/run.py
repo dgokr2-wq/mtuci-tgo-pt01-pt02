@@ -213,7 +213,7 @@ def full_evaluation(model, tokenizer, train_words, val_words, count, device):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--fast", action="store_true", help="200 шагов для проверки")
+    parser.add_argument("--fast", action="store_true", help="200 шагов и сравнение с Qwen на 300 словах")
     parser.add_argument("--bpe", type=Path, default=HERE.parent / "pt01/artifacts/bpe.json")
     parser.add_argument("--output", type=Path, default=HERE / "artifacts")
     parser.add_argument("--threads", type=int, default=min(4, os.cpu_count() or 1))
@@ -276,6 +276,15 @@ def main():
         if name == "greedy":
             run["loop_start"] = first_repeat(ids)
         runs.append(run)
+    evaluation = full_evaluation(model, tokenizer, train_words, val_words,
+                                 300 if args.fast else 2000, device)
+    if args.fast:
+        from qwen_bonus import load_qwen, score
+
+        qwen, qwen_tokenizer = load_qwen()
+        evaluation["qwen"] = score(qwen, qwen_tokenizer, train_words[-1],
+                                   val_words[:evaluation["words"]])
+
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     def save(name, value):
@@ -290,8 +299,7 @@ def main():
         csv.writer(file).writerows([("step", "train_loss", "val_loss"), *curve])
     save("samples.json", dict(prompt=PROMPT, temperature=0.8, samples=samples))
     save("generation.json", dict(model="tiny", prompt=PROMPT, max_new_tokens=new_tokens, runs=runs))
-    save("eval.json", full_evaluation(model, tokenizer, train_words, val_words,
-                                      300 if args.fast else 2000, device))
+    save("eval.json", evaluation)
 
 
 if __name__ == "__main__":
